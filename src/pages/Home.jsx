@@ -7,9 +7,12 @@ export default function Home({ onNavigate }) {
       <div className="lg:col-span-5 flex justify-center lg:justify-start relative z-10">
         <div className="relative w-56 h-[320px] sm:w-64 sm:h-[380px] md:w-72 md:h-[430px] lg:w-[380px] lg:h-[530px] xl:w-[410px] xl:h-[570px] rounded-[28px] sm:rounded-[32px] overflow-hidden shadow-2xl border-4 border-white dark:border-[#252525] bg-neutral-200 dark:bg-neutral-800">
           <img
-            src="/images/profile.jpg"
+            src="./images/profile.jpg"
             alt="Ryan Figueroa Profile"
             className="w-full h-full object-cover"
+            onError={(e) => {
+              e.currentTarget.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&auto=format&fit=crop&q=80";
+            }}
           />
         </div>
       </div>

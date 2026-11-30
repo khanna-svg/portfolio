@@ -9,7 +9,7 @@ export const portfolioProjects = [
     description: "A web app that helps students and campus staff report, search, and claim lost items easily.",
     githubUrl: "https://github.com/khanna-svg/campus-lost-found",
     demoUrl: "https://campus-lost-found-one-alpha.vercel.app",
-    previewImage: "/images/campus-lost-found.webp",
+    previewImage: "./images/campus-lost-found.webp",
     tags: ["Laravel Blade", "PHP 8.2", "Supabase", "Vercel"]
   },
   {
@@ -22,7 +22,7 @@ export const portfolioProjects = [
     description: "A thesis repository web platform that allows students to upload, search, and ask AI assistant for thesis-related queries.",
     githubUrl: "https://github.com/khanna-svg/sac-repository",
     demoUrl: "https://sac-repository.vercel.app",
-    previewImage: "/images/thesis-repository.webp",
+    previewImage: "./images/thesis-repository.webp",
     tags: ["Laravel Blade", "PHP 8.2", "Supabase", "Vercel"]
   },
   {
@@ -35,7 +35,7 @@ export const portfolioProjects = [
     description: "Built a mobile app using Android Studio and Firebase to help people find quick daily jobs and hire workers easily.",
     githubUrl: "https://github.com/khanna-svg/thesis-repo",
     demoUrl: "",
-    previewImage: "/images/dayhire.webp",
+    previewImage: "./images/dayhire.webp",
     tags: ["Android Studio", "Firebase", "Mobile UI"]
   }
 ];
