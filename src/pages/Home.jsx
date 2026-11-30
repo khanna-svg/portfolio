@@ -18,7 +18,7 @@ export default function Home({ onNavigate }) {
       <div className="lg:col-span-7 space-y-5 sm:space-y-6 text-center lg:text-left relative z-20">
         <h1 className="font-poppins text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold uppercase tracking-tight text-neutral-900 dark:text-white leading-tight">
           <span className="text-primary block font-bold">- I'm Ryan Figueroa.</span>
-          Full-Stack Web Developer.
+          Full-Stack Developer.
         </h1>
 
         <p className="text-xs sm:text-sm md:text-base text-neutral-700 dark:text-neutral-300 font-normal leading-relaxed max-w-xl mx-auto lg:mx-0">
