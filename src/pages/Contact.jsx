@@ -29,7 +29,7 @@ export default function Contact() {
         {/* Info Left */}
         <div className="lg:col-span-5 space-y-4 sm:space-y-5">
           <h2 className="font-poppins font-bold text-lg sm:text-xl text-neutral-900 dark:text-white">
-            DON'T BE SHY!
+            INTERESTED?
           </h2>
           <p className="text-xs sm:text-sm text-neutral-700 dark:text-neutral-300 font-normal leading-relaxed">
             Feel free to get in touch with me. I am always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
