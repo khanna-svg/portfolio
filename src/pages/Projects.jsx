@@ -84,7 +84,7 @@ export default function Projects() {
                     <div className="flex items-center justify-between">
                       {project.demoUrl ? (
                         <span className="flex items-center gap-1.5 text-[10px] sm:text-[11px] text-emerald-400 font-poppins font-semibold drop-shadow">
-                          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> Live Demo
+                          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> Live
                         </span>
                       ) : (
                         <span className="flex items-center gap-1.5 text-[10px] sm:text-[11px] text-amber-400 font-poppins font-semibold drop-shadow">
