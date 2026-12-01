@@ -251,10 +251,10 @@ export default function About() {
                     2021 — PRESENT
                   </span>
                   <h4 className="font-poppins font-bold text-sm sm:text-base text-neutral-900 dark:text-white">
-                    Bachelor Degree <span className="font-normal text-neutral-500 dark:text-neutral-400">— Advance Central College</span>
+                    Bachelor Degree <span className="font-normal text-neutral-500 dark:text-neutral-400">— St. Anthony's College</span>
                   </h4>
                   <p className="text-xs text-neutral-600 dark:text-neutral-400 font-light leading-relaxed">
-                    Graduate of Bachelor of Science in Information Systems
+                    Bachelor of Science in Information Technology
                   </p>
                 </div>
 
