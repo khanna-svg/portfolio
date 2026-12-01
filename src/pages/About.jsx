@@ -30,11 +30,10 @@ export default function About() {
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
-              className={`px-3.5 sm:px-4 py-1.5 rounded-full transition shadow-sm cursor-pointer text-[11px] sm:text-xs ${
-                activeTab === tab.id
+              className={`px-3.5 sm:px-4 py-1.5 rounded-full transition shadow-sm cursor-pointer text-[11px] sm:text-xs ${activeTab === tab.id
                   ? 'bg-primary text-white'
                   : 'text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white'
-              }`}
+                }`}
             >
               {tab.label}
             </button>
@@ -89,20 +88,22 @@ export default function About() {
             </div>
 
             <div className="pt-2">
-              <button
+              <a
+                href="./Ryan_Figueroa_Resume.pdf"
+                download="Ryan_Figueroa_Resume.pdf"
                 onClick={handleDownloadCV}
                 className="split-btn group relative inline-flex items-center gap-4 px-6 sm:px-7 py-3 rounded-full border-2 border-primary text-neutral-900 dark:text-white font-poppins font-bold text-xs uppercase tracking-wider overflow-hidden transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
               >
                 <span className="btn-slider absolute inset-0 bg-primary translate-x-full group-hover:translate-x-0 transition-transform duration-300" />
                 <span className="relative z-10 group-hover:text-white transition-colors">
-                  {copied ? 'CV Ready!' : 'Download CV'}
+                  {copied ? 'Downloaded!' : 'Download CV'}
                 </span>
                 <span className="relative z-10 w-8 h-8 -mr-4 rounded-full bg-primary text-white flex items-center justify-center group-hover:scale-105 transition-transform">
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                   </svg>
                 </span>
-              </button>
+              </a>
             </div>
           </div>
 
